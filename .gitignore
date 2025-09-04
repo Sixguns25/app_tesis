@@ -1,0 +1,47 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+
+# Generated files
+*.lock
+*.log
+
+# Build outputs
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/.generated/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Android specific
+.android/
+.gradle/
+local.properties
+**/android/key.properties
+
+# iOS specific (por si en un futuro lo compilan en Mac)
+ios/Pods/
+ios/.symlinks/
+ios/Runner.xcworkspace/
+DerivedData/
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# MacOS
+.DS_Store
